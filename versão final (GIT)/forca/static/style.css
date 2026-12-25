@@ -1,0 +1,32 @@
+/* Tema: partida de forca na folha de caderno */
+:root { --papel:#fbfcfe; --pauta:#cfe0f3; --margem:#e2707a; --caneta:#1d3a8a; --erro:#c0283a; --certo:#1f7a4d; }
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; color: var(--caneta);
+  font-family: "Patrick Hand", cursive; font-size: 1.2rem;
+  background: repeating-linear-gradient(var(--papel) 0 31px, var(--pauta) 31px 32px);
+}
+main { max-width: 34rem; margin: 0 auto; padding: 1rem 1rem 2rem 3.5rem; border-left: 2px solid var(--margem); min-height: 100vh; }
+@media (min-width: 40rem) { main { border-right: 2px solid var(--margem); padding-right: 3.5rem; } }
+h1 { margin: 0; font-size: 2.6rem; font-weight: 400; }
+svg { display: block; width: min(100%, 15rem); margin: auto; fill: none; stroke: currentColor; stroke-width: 4; stroke-linecap: round; }
+.boneco { stroke: var(--erro); }
+.palavra { display: flex; justify-content: center; gap: .3rem; }
+.palavra span { flex: 0 1 2rem; height: 2.6rem; border-bottom: 3px solid; text-align: center; text-transform: uppercase; font-size: 1.8rem; }
+.aviso { text-align: center; min-height: 1.6em; }
+.teclado { display: grid; grid-template-columns: repeat(auto-fill, minmax(2.6rem, 1fr)); gap: .4rem; }
+button { font: inherit; color: inherit; background: var(--papel); border: 2px solid; border-radius: 40% 10% 35% 12% / 12% 35% 10% 40%; min-height: 2.6rem; cursor: pointer; }
+button:hover:enabled { background: var(--pauta); }
+button:focus-visible { outline: 3px solid var(--margem); outline-offset: 2px; }
+button:disabled { cursor: default; opacity: .4; }
+button.certa { color: var(--certo); opacity: 1; }
+button.errada { color: var(--erro); opacity: .7; text-decoration: line-through; }
+.nova { display: block; margin: 1.5rem auto 0; padding: 0 1.5rem; }
+.legenda { margin: 0; text-align: center; }
+.digitadas { margin-top: 1.5rem; padding: .5rem 1rem; border: 2px solid; background: var(--papel); }
+.digitadas h2 { margin: 0 0 .3rem; font-size: 1.3rem; font-weight: 400; }
+.digitadas p { margin: 0; }
+.digitadas span { display: inline-block; margin-right: .7rem; font-size: 1.5rem; }
+.digitadas .certa { color: var(--certo); }
+.digitadas .errada { color: var(--erro); text-decoration: line-through; }
+.dica { margin: .5rem 0 0; text-align: center; font-size: 1.4rem; }

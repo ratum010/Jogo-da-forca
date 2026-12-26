@@ -8,7 +8,7 @@ A primeira versão, de terminal, foi escrita por mim com ajuda do Copilot; a ver
     pip install -r requirements.txt
     python app.py
 
-Abra o link que sera gerado pelo Flask
+Abra http://127.0.0.1:5000
 
 ## Estrutura
 
